@@ -1,0 +1,3 @@
+These files are worked out from EXIOBASE 3.8.2 (Stadler and others, https://doi.org/10.5281/zenodo.5589597, CC BY-SA 4.0),
+changed with figures from the OECD, Eurostat and the World Bank. They are shared under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/

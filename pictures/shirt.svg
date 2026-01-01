@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Trebuchet MS, Gill Sans, Fira Sans, sans-serif">
+<rect width="1200" height="560" fill="#c3cdc4"/>
+<path d="M40 62H1160" stroke="#2e3b36" stroke-width="9" stroke-linecap="round"/>
+<path d="M335 62Q325 131 335 174" fill="none" stroke="#5c6561" stroke-width="2"/>
+<g transform="rotate(-5 335 174)"><path d="M285 160H385L413 190V337H257V190Z" fill="#fbfaf4" stroke="#8b958d"/><circle cx="335" cy="174" r="6" fill="#c3cdc4" stroke="#5c6561" stroke-width="2"/>
+<text x="273" y="216" font-size="21" fill="#1f2422">sewing</text>
+<path d="M273.5 246l0.5 -18M279.1 246l0.7 -18M284.6 246l0.8 -18M290.2 246l1.0 -18M271.0 242L297.0 231M308.3 246l1.3 -18M313.8 246l1.4 -18M318.4 246l0.6 -18M323.9 246l0.7 -18M305.0 242L331.0 231M342.0 246l1.0 -18M347.6 246l1.2 -18M353.1 246l1.3 -18M357.7 246l0.5 -18M339.0 242L365.0 231M375.8 246l0.8 -18M381.4 246l1.0 -18M386.9 246l1.1 -18M392.5 246l1.3 -18M373.0 242L399.0 231M273.6 273l0.6 -18M279.1 273l0.7 -18M284.7 273l0.9 -18M290.2 273l1.0 -18M271.0 269L297.0 258M308.3 273l1.3 -18M312.9 273l0.5 -18M318.5 273l0.7 -18M324.0 273l0.8 -18M305.0 269L331.0 258M342.1 273l1.1 -18M347.7 273l1.3 -18M353.2 273l1.4 -18M357.8 273l0.6 -18M339.0 269L365.0 258M375.9 273l0.9 -18M381.4 273l1.0 -18M387.0 273l1.2 -18" fill="none" stroke="#1f2422" stroke-width="2" stroke-linecap="round"/>
+<text x="273" y="303" font-size="18" fill="#b2281e">38 minutes</text></g>
+<path d="M505 62Q513 177 505 266" fill="none" stroke="#5c6561" stroke-width="2"/>
+<g transform="rotate(4 505 266)"><path d="M455 252H555L583 282V454H427V282Z" fill="#fbfaf4" stroke="#8b958d"/><circle cx="505" cy="266" r="6" fill="#c3cdc4" stroke="#5c6561" stroke-width="2"/>
+<text x="443" y="308" font-size="21" fill="#1f2422">shops and</text>
+<text x="443" y="333" font-size="21" fill="#1f2422">wholesale</text>
+<path d="M443.5 363l0.5 -18M449.1 363l0.7 -18M454.6 363l0.8 -18M460.2 363l1.0 -18M441.0 359L467.0 348M478.3 363l1.3 -18M483.8 363l1.4 -18M488.4 363l0.6 -18M493.9 363l0.7 -18M475.0 359L501.0 348M512.0 363l1.0 -18M517.6 363l1.2 -18M523.1 363l1.3 -18M527.7 363l0.5 -18M509.0 359L535.0 348M545.8 363l0.8 -18M551.4 363l1.0 -18M556.9 363l1.1 -18M562.5 363l1.3 -18M543.0 359L569.0 348M443.6 390l0.6 -18" fill="none" stroke="#1f2422" stroke-width="2" stroke-linecap="round"/>
+<text x="443" y="420" font-size="18" fill="#b2281e">21 minutes</text></g>
+<path d="M672 62Q666 134 672 180" fill="none" stroke="#5c6561" stroke-width="2"/>
+<g transform="rotate(-3 672 180)"><path d="M622 166H722L750 196V341H594V196Z" fill="#fbfaf4" stroke="#8b958d"/><circle cx="672" cy="180" r="6" fill="#c3cdc4" stroke="#5c6561" stroke-width="2"/>
+<text x="610" y="222" font-size="21" fill="#1f2422">weaving</text>
+<text x="610" y="247" font-size="21" fill="#1f2422">cloth</text>
+<path d="M610.5 277l0.5 -18M616.1 277l0.7 -18M621.6 277l0.8 -18M627.2 277l1.0 -18M608.0 273L634.0 262M645.3 277l1.3 -18M650.8 277l1.4 -18M655.4 277l0.6 -18M660.9 277l0.7 -18M642.0 273L668.0 262M679.0 277l1.0 -18" fill="none" stroke="#1f2422" stroke-width="2" stroke-linecap="round"/>
+<text x="610" y="307" font-size="18" fill="#b2281e">11 minutes</text></g>
+<path d="M822 62Q832 181 822 274" fill="none" stroke="#5c6561" stroke-width="2"/>
+<g transform="rotate(5 822 274)"><path d="M772 260H872L900 290V435H744V290Z" fill="#fbfaf4" stroke="#8b958d"/><circle cx="822" cy="274" r="6" fill="#c3cdc4" stroke="#5c6561" stroke-width="2"/>
+<text x="760" y="316" font-size="21" fill="#1f2422">office</text>
+<text x="760" y="341" font-size="21" fill="#1f2422">work</text>
+<path d="M760.5 371l0.5 -18M766.1 371l0.7 -18M771.6 371l0.8 -18M777.2 371l1.0 -18M758.0 367L784.0 356M795.3 371l1.3 -18" fill="none" stroke="#1f2422" stroke-width="2" stroke-linecap="round"/>
+<text x="760" y="401" font-size="18" fill="#b2281e">6 minutes</text></g>
+<path d="M968 62Q960 134 968 180" fill="none" stroke="#5c6561" stroke-width="2"/>
+<g transform="rotate(-4 968 180)"><path d="M918 166H1018L1046 196V341H890V196Z" fill="#fbfaf4" stroke="#8b958d"/><circle cx="968" cy="180" r="6" fill="#c3cdc4" stroke="#5c6561" stroke-width="2"/>
+<text x="906" y="222" font-size="21" fill="#1f2422">growing</text>
+<text x="906" y="247" font-size="21" fill="#1f2422">cotton</text>
+<path d="M906.5 277l0.5 -18M912.1 277l0.7 -18M917.6 277l0.8 -18M923.2 277l1.0 -18M904.0 273L930.0 262" fill="none" stroke="#1f2422" stroke-width="2" stroke-linecap="round"/>
+<text x="906" y="307" font-size="18" fill="#b2281e">5 minutes</text></g>
+<path d="M1106 62Q1112 175 1106 262" fill="none" stroke="#5c6561" stroke-width="2"/>
+<g transform="rotate(3 1106 262)"><path d="M1056 248H1156L1184 278V450H1028V278Z" fill="#fbfaf4" stroke="#8b958d"/><circle cx="1106" cy="262" r="6" fill="#c3cdc4" stroke="#5c6561" stroke-width="2"/>
+<text x="1044" y="304" font-size="21" fill="#1f2422">everything</text>
+<text x="1044" y="329" font-size="21" fill="#1f2422">else</text>
+<path d="M1044.5 359l0.5 -18M1050.1 359l0.7 -18M1055.6 359l0.8 -18M1061.2 359l1.0 -18M1042.0 355L1068.0 344M1079.3 359l1.3 -18M1084.8 359l1.4 -18M1089.4 359l0.6 -18M1094.9 359l0.7 -18M1076.0 355L1102.0 344M1113.0 359l1.0 -18M1118.6 359l1.2 -18M1124.1 359l1.3 -18M1128.7 359l0.5 -18M1110.0 355L1136.0 344M1146.8 359l0.8 -18M1152.4 359l1.0 -18M1157.9 359l1.1 -18M1163.5 359l1.3 -18M1144.0 355L1170.0 344M1044.6 386l0.6 -18M1050.1 386l0.7 -18M1055.7 386l0.9 -18M1061.2 386l1.0 -18M1042.0 382L1068.0 371M1079.3 386l1.3 -18M1083.9 386l0.5 -18M1089.5 386l0.7 -18M1095.0 386l0.8 -18M1076.0 382L1102.0 371M1113.1 386l1.1 -18M1118.7 386l1.3 -18M1124.2 386l1.4 -18M1128.8 386l0.6 -18M1110.0 382L1136.0 371M1146.9 386l0.9 -18M1152.4 386l1.0 -18" fill="none" stroke="#1f2422" stroke-width="2" stroke-linecap="round"/>
+<text x="1044" y="416" font-size="18" fill="#b2281e">37 minutes</text></g>
+<g transform="translate(-40 0)"><path d="M168 62v18" stroke="#5c6561" stroke-width="3"/><path d="M92 118 L142 92 Q168 118 194 92 L244 118 L274 178 L240 196 L228 172 L228 330 L108 330 L108 172 L96 196 L62 178 Z" fill="#8fa7b8" stroke="#1f2422" stroke-width="3" stroke-linejoin="round"/><path d="M142 92Q168 130 194 92" fill="#c3cdc4" stroke="#1f2422" stroke-width="3"/></g>
+<text x="60" y="520" font-size="21" fill="#1f2422">A $40 shirt in the United States holds about 2 hours of work. One stroke is a minute.</text></svg>

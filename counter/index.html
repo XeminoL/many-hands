@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Many Hands: whose work is in the things you buy</title>
+<meta name="description" content="Pick something you buy and get a receipt for the working hours inside it: who did them, in which country, and where your money went.">
+<meta property="og:title" content="Many Hands">
+<meta property="og:description" content="A receipt for the working hours inside the things you buy.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://xeminol.github.io/many-hands/card.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="counter.css">
+<script type="module" src="till.js"></script>
+</head>
+<body>
+<header class="sign">
+<h1>Many Hands</h1>
+<p>Other people worked for hours on the things you buy. Ring something up to see who.</p>
+</header>
+<main>
+<form class="till" id="till" novalidate>
+<div class="screen">
+<label for="price">Price</label>
+<span class="money"><span id="coin">USD</span><input id="price" inputmode="decimal" autocomplete="off" aria-describedby="trouble"></span>
+</div>
+<p class="trouble" id="trouble" role="alert"></p>
+<div class="slots">
+<label>Bought in <select id="shop"></select></label>
+<label>You earn, an hour <input id="earning" inputmode="decimal" autocomplete="off"></label>
+</div>
+<fieldset class="keys" id="keys">
+<legend>What did you buy?</legend>
+</fieldset>
+</form>
+<section class="roll" aria-label="Receipt">
+<div class="slot"></div>
+<article class="paper" id="paper" aria-busy="true"></article>
+<p class="said" id="said" role="status"></p>
+</section>
+</main>
+<footer>
+<a href="about.html">Where the numbers come from</a>
+<a href="privacy.html">Privacy and terms</a>
+<a href="https://github.com/XeminoL/many-hands">Code</a>
+</footer>
+<noscript>This page needs JavaScript to print the receipt.</noscript>
+</body>
+</html>
